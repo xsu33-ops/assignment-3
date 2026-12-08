@@ -1,1 +1,198 @@
-<h1>Hello World Wide Web!</h1>
+<!DOCTYPE html>
+<html lang="en-ca">
+<head>
+    <meta charset="UTF-8">
+    <title>My Little Diary</title>  
+<link rel="preconnect" href="https://fonts.googleapis.com"> 
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frijole&display=swap" rel="stylesheet">
+<!-- This is a code given by chatgpt because the font won't load--> 
+<style>
+  body {
+    background: lightgrey;
+    margin: 0;
+  }
+    
+  .hero-image { 
+    background-image: url("home-folder/homepage.jpg");
+    height: 650px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    bottom: 40px;
+  } 
+    
+  .main_container {
+    background-image: url("home-folder/heading.jpg");
+    width: 1200px;
+    height: 1350px;
+    margin: 120px auto;
+  }
+    
+  ul {
+    padding: 20px;
+    text-align: center;
+  }
+    
+  li{
+    display: inline-block;
+    font-size: 30px;
+    padding: 20px 30px;
+  }
+    
+  a {
+    color: #332421;
+    text-decoration: none;
+    font-family: "Frijole", serif;
+    font-size: 1em;
+    font-weight: Bold;
+  }
+    
+  img {
+    width: 30%;
+    position: relative; /* A suggestion code given by Chatgpt that I forgot I had to include*/
+    top: 40px;
+    left: 50px;
+  }
+    
+  .about_me { /* A suggested container that Chatgpt recommended me to make*/
+    position: relative;
+  }
+    
+  .background { /* A suggested CSS that Chatgpt recommended me to make*/
+    width: 100%; 
+    height: auto;
+    position: absolute;
+    top: -8%;
+    left: 0;
+  }
+    
+  .info_text { /* A suggested CSS that Chatgpt recommended me to make*/
+    position: relative;
+    padding: 40px;
+    font-family: "Copperplate", fantasy;
+    font-size: 10em;
+    font-weight: Bold;
+    color: black;
+  }
+    
+  .about_me h1  {
+    font-size: 35px;
+    position: relative;
+    text-align: left;
+    left: 410px; /* A direction change suggested by Chatgpt. I had trouble with aligning the texts*/
+    top: -300px;
+  }
+  
+  .about_me h2  {
+    font-size: 30px;
+    position: relative;
+    text-align: left;
+    left: 25px; /* A direction change suggested by Chatgpt. I had trouble with aligning the texts*/
+    top: -120px;
+    color: royalblue;
+  }
+    
+  .about_me p {
+    font-size: 20px;
+    position: relative;
+    text-align: left;
+    left: 410px; 
+    top: -360px;
+  }
+    
+  .about_me button {
+    background-color: yellow; 
+    color: Black;
+    font-size: 20px;
+    border-radius: 10px;
+    position: relative;
+    text-align: left;
+    left: 410px; 
+    top: -360px; 
+  }
+    
+  .about_web h1  {
+    position: relative;
+    text-align: left;
+    left: 300px; /* A direction change suggested by Chatgpt. I had trouble with aligning the texts*/
+    top: -170px;
+    font-family: "Copperplate", fantasy;
+    font-size: 2.75em;
+    font-weight: Bold;
+    color: brown;
+  }
+    
+  .about_web p {
+    position: relative;
+    text-align: center;
+    left: -115px; 
+    top: -180px;
+    font-family: "Copperplate", fantasy;
+    font-size: 1.5em;
+    font-weight: Bold;
+    color: brown;
+  }
+  
+  </style>
+</head>
+  
+<body>
+<div class="main_container">
+  <ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="friends.html">FRIENDS</a></li>
+    <li><a href="my-diary.html">MY DIARY</a></li>
+    <li><a href="ablum.html">ABLUM</a></li>
+  </ul>
+  <div class="hero-image">
+  <div class="hero-text">
+  </div>
+</div>
+<!--
+Code copied from: [https://www.w3schools.com/howto/howto_css_hero_image.asp]
+Author: [W3school]
+Name: [How TO - Hero Image]
+Description: ["Learn how to create a Hero Image with CSS" from the website]
+Date retrieved: [Dec 5, 2026]
+-->
+  
+<div class="about_me">
+  <img src="home-folder/background.jpg" class="background" alt="The background of home page">
+  <img src="ablumpic/pic5.jpg" alt="A picture of myself">
+  <div class="info_text">
+  <h1>About Me</h1>
+  <h2>Susanna Cheng</h2>
+  <p>I’m a second-year Global Business and Digital Arts student at <br>
+    the University of Waterloo who feels passionate and inspired <br>
+    by all kinds of design, art, and fashion. I enjoy discovering <br>
+    different creative designs in my daily life, which inspire me to <br> 
+    create beauty myself. The power of design motivates me and <br>
+    keeps me curious to explore creative works from around the <br>
+    world, appreciate them with my own eyes, and collect them <br>
+    whenever possible. </p>
+  <button><a href="mailto:s2236che@uwaterloo.ca">Contact Me!</a></button>
+  </div>
+</div>
+  
+<div class="about_web">
+  <h1>About This Website</h1>
+  <p>What inspired me to create this website <br> 
+    is a habit I’ve had since high school. I enjoy <br>
+    sharing and writing short paragraphs on <br> 
+    soical media platforms about the events <br> 
+    happening in my life, along with pictures. I <br>
+    believe one of the most meaningful things <br> 
+    about keeping a diary is being able <br>
+    to look back and see how much you've <br> 
+    grown over time. That allows you to <br>
+    preserve happy memories and revisit <br>
+    meaningful moments from the past <br>
+    in a personal space of <br>
+    your own.</p>
+</div>
+</div>
+</body>
+</html>
+ 
